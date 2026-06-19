@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/img/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <!-- Container Principal - mainContainer -->
+         <div id="mainContainer">
+
+            <!-- Banner Container -->
+             <div id="bannerContainer">
+                <img src="/img/banner1.png" alt="Crie uma conta no Instagram">
+             </div>
+
+             <!-- Login e registro -->
+              <div id="formContainer">
+                <div id="formBox">
+                    <img id="logoInsta" src="/img/logo_instagram.png" alt="Logotipo do Instagram">
+
+                    <form action="userdata.php" method="post" id="loginForm">
+                        <input type="text" name="username" id="username" placeholder="Número de telefone, usuário ou e-mail">
+                        <input type="password" name="password" id="password" placeholder="Senha">
+                        <input type="submit" value="Entrar">
+                    </form>
+
+                    <!-- Separador -->
+                     <div class="separador">
+                        <div class="line"></div>
+                        <span>ou</span>
+                     </div>
+
+                     <!-- Link de login facebook -->
+                      <div>
+                        <div id="facebookLogin">
+                            <a href="#"><img src="/img/logo_facebook.svg" alt="Logo do Facebook"> <span> Entrar com o Facebook</span></a>
+                        </div>                
+                      </div>
+
+                      <!-- Link de Login Esqueci a Senha -->
+                       <div id="esqueceuPassword">
+                        <a href="#">Esqueceu a senha?</a>
+                       </div>
+                </div>
+
+                <!-- Conta de Registro -->
+                 <div id="registerContainer">
+                    <p>Não têm conta? <a href="#">Cadastre-se</a></p>
+                 </div>
+
+                 <!-- Obtenha o Aplicativo -->
+                  <div id="getAppContainer">
+                    <p>Obtenha o Aplicativo</p>
+                    <a href=""><img src="/img/apple_btn.png" alt="Apple Store"></a>
+                    <a href=""><img src="/img/gplay_btn.png" alt="Google Play"></a>
+                  </div>
+              </div>
+         </div>
+    </main>
+
+    <footer>
+        <nav>
+            <ul id="footerLink">
+                <li><a href="#">Meta</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Ajuda</a></li>
+                <li><a href="#">API</a></li>
+                <li><a href="#">Privacidade</a></li>
+                <li><a href="#">Termos</a></li>
+                <li><a href="#">Principais Contas</a></li>
+                <li><a href="#">Hashtags</a></li>
+                <li><a href="#">Localização</a></li>
+                <li><a href="#">Instagram Lite</a></li>
+            </ul>
+        </nav>
+        <p id="copyright">&copy; 2026 Instagram from Meta</p>
+    </footer>
+</body>
+</html>
